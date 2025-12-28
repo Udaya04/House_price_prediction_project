@@ -1,3 +1,10 @@
-sklearn
+scikit-learn
 pandas
 numpy
+seaborn
+matplotlib
+xgboost
+catboost
+dill
+
+#-e .
